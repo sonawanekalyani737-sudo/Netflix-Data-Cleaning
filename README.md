@@ -29,10 +29,19 @@ The following cleaning activities were performed using Microsoft Excel:
 - Organized and prepared the dataset for further analysis.
 
 ## 📁 Project Files
-The Excel workbook contains two sheets:
 
-- **Before Cleaning:** Original Netflix dataset.
-- **After Cleaning:** Cleaned and prepared dataset.
+This repository contains the following project files:
+
+1. **netflix_title.csv.xlsx** – Original Netflix dataset.
+2. **Netflix_Data_Analysis_Week2.xlsx** – Excel workbook containing:
+   - Before Cleaning
+   - Cleaned_Data
+   - Week 2 Analysis
+   - Pivot Table
+   - Week 2 Findings
+3. **Netflix_Data_Analysis_Week2.docx** – Week 2 project report.
+4. **README.md** – Project overview and documentation.
+
 
 ## ❓ Business Questions
 1. How many Movies and TV Shows are available on Netflix?
